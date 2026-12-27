@@ -1,20 +1,21 @@
-<img src="assets/banner.png" alt="Abdulaziz Alhoshan. HR operations, AI tools and Arabic games" width="100%">
+<img src="assets/banner.png" alt="Abdulaziz Alhoshan. HR operations, talent acquisition and AI tools" width="100%">
 
-I'm **Abdulaziz**. I work in HR operations in Saudi Arabia, and I use AI to build tools that cut its manual work. I also make Arabic multiplayer games. Both live here, under **ZIZ° Lab**.
+I'm **Abdulaziz**. I work in **HR operations** and **talent acquisition** in Saudi Arabia, and I use AI to build tools that cut the manual work in both. I also make Arabic multiplayer games. Both live here, under **ZIZ° Lab**.
 
-## HR automation
+## HR and recruiting automation
 
-**HR Claude Skills**: eight skills that teach Claude to handle day-to-day HR work in Saudi Arabia.
+**[HR Claude Skills](https://github.com/ziz-lab/hr-claude-skills)**: eight skills that teach Claude to handle day-to-day HR and recruiting work in Saudi Arabia.
 
 | Area | What it does |
 |---|---|
+| Sourcing | Finds candidates on LinkedIn, follows up on replies and adds them to the ATS |
+| Screening and interviews | Checks CVs against the job requirements, prepares questions and schedules interviews |
 | Employee records | Compares the employee mastersheet with payroll, Zoho, Muqeem and Qiwa, then lists the differences for approval |
 | Government support | Finds employees who may qualify for HRDF support before the deadline passes |
 | Letters and requests | Prepares employee letters and files HR requests in Zoho People |
-| Recruiting | Sources and screens candidates, and schedules interviews |
 | Helpdesk | Reports what employees ask for and how long requests take |
 
-A person approves every step that sends, submits or changes data. The repository is private for now.
+A person approves every step that sends, submits or changes data.
 
 ## ZIZ° Games
 
