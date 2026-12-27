@@ -1,6 +1,6 @@
 <img src="assets/banner.png" alt="Abdulaziz Alhoshan. HR operations, talent acquisition and AI tools" width="100%">
 
-I'm **Abdulaziz**. I work in **HR operations** and **talent acquisition** in Saudi Arabia, and I use AI to build tools that cut the manual work in both. I also make Arabic multiplayer games. Both live here, under **ZIZ° Lab**.
+I'm **Abdulaziz**. I work in **HR operations** and **talent acquisition** in Saudi Arabia, and I use AI to build tools that cut the manual work in both. In my own time I build all kinds of projects with AI, from websites and apps to games, under the name **ZIZ° Lab**.
 
 ## HR and recruiting automation
 
@@ -17,7 +17,11 @@ I'm **Abdulaziz**. I work in **HR operations** and **talent acquisition** in Sau
 
 A person approves every step that sends, submits or changes data.
 
-## ZIZ° Games
+## Personal projects
+
+Everything here is built with AI, from the first idea to the working product. More projects are in progress.
+
+### ZIZ° Games
 
 Arabic party games for the phone. Open a link, share a 6-digit room code and play with friends. Nothing to download.
 
